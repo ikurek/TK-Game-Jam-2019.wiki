@@ -3,7 +3,7 @@ Przedmioty, które są dostępne przez cały czas w grze - w niektórych przypad
 
 
 ## Miejsce na przedmioty z epoki
-* Kamień
+* Kamienny kamień
 * Stół
 * nowoczesny stół z ikei
 
