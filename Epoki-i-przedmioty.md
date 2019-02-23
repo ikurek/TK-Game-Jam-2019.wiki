@@ -4,3 +4,4 @@
 * bumerang(???)
 # Starożytność
 * świeca
+* szkło(?)
