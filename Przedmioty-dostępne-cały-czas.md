@@ -1,3 +1,7 @@
+# Ogólny opis
+Przedmioty, które są dostępne przez cały czas w grze - w niektórych przypadkach wymagają posiadania innych itemów - > woda wymaga garnka
+
+
 ## Miejsce na przedmioty z epoki
 * Kamień
 * Stół
