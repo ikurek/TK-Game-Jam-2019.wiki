@@ -1,5 +1,7 @@
 # Welcome to the TK-Game-Jam-2019!  
 
+## [Game Design Document](https://github.com/ikurek/TK-Game-Jam-2019/wiki/Game-Design-Document)
+
 ## [Przedmioty dostępne cały czas](https://github.com/ikurek/TK-Game-Jam-2019/wiki/Przedmioty-dost%C4%99pne-ca%C5%82y-czas)
 
 ## [Epoki i przedmioty](https://github.com/ikurek/TK-Game-Jam-2019/wiki/Epoki-i-przedmioty)  
